@@ -1,0 +1,33 @@
+```properties
+warpAlreadyExists=&6Warp &c{0} &6already exists\!
+warpNotFound=&6Warp &c{0} &6doesn''t exists\!
+warpNameRestricted=&6Warp name &c"{0}" &6is not allowed\!
+notOwnerOfWarp=&6Warp &c{0} &6is not yours\!
+warpRemoved=&6Warp &c{0} &6removed\!
+warpRemovedOther=&6{0}''s &c{0} &6warp removed\!
+warpRemoveError=&6Warp &c{0} &6could not be removed\!
+warpCreated=&6Warp &c{0} &6created\!
+warpCreateError=&6Warp &c{0} &6could not be created\!
+warpNameWithIllegalChars=The warp name contains illegal characters\! Only ASCII and Unicode characters are allowed\!
+warpList=&6Warps (Page {0}/{1})\: &a{2}
+ownWarps=&6Your warps\: &b{0}
+unlimited=Unlimited
+help.warp_count=&6You have {0}/{1} warps.
+help.warp=&6Teleports to a specified warp
+help.list=&6Lists all player warps
+help.listown=&6Lists all your warps
+help.create=&6Create a new warp
+help.remove=&6Remove a warp
+help.reload=&6Reload config and warps
+help.updatemsg=&6Update messages.properties file
+noPerm=You don''t have permission to perform this command\!
+none=None
+error=&4An error occurred\! Please notify an Administrator \!
+errorWithMsg=&4Error\: &c{0}
+reload=Config and Warps reloaded\! ({0})
+warpLimitReached=&cYou can''t create more warps\! Your limit is &6{0} warps&c.
+warping=&6Warping to &c{0}&6...
+worldDisallowed=You can''t use warps in this world!
+plugin=&e{0} plugin v{1} created by {2}
+version=6.1
+```
