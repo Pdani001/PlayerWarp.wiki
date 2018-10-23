@@ -26,7 +26,7 @@ Defaults: true - grant by default, false - won't do anything, op - grant for ops
   * default: `false`
 * `playerwarp.remove.others`
   * default: `false`
-  * description: `Permission to remove other players warps`
+  * Permission to remove other players warps
 * `playerwarp.limit.#`
   * default: `false`
   * Replace `#` by the number of warps you want to allow the player to be able to create
