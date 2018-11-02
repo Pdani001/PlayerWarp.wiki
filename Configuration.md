@@ -20,6 +20,12 @@ worlds:
   - world_the_end
   - world_nether
 
+# World name aliases used in the "info" sub-command
+worldAlias:
+  world: World
+  world_the_end: The End
+  world_nether: Nether
+
 # Disabled/Restricted warp names
 restricted:
   - create
@@ -28,6 +34,8 @@ restricted:
   - listown
   - reload
   - updatemsg
+  - info
+  - count
 
 # Color code for the commands in help
 cmdcolor: 6
@@ -46,6 +54,17 @@ cmdargs:
   reload: reload
   # Only used, if autoUpdateMessages is set to false
   updatemsg: updatemsg
+  # Get information about warps
+  info: info
+  # Get/Set the number of warps a player can create
+  count: count
+  count-add: add
+  count-del: del
+  count-info: info
+  # Player placeholder used in help
+  player: '<player>'
+  # Amount placeholder used in help
+  amount: '[amount]'
   # Warp placeholder used in help
   warp: '<warp>'
 ```
