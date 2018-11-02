@@ -50,6 +50,12 @@ help.list=&6Lists all player warps
 # /playerwarp listown - help
 help.listown=&6Lists all your warps
 
+# /playerwarp info <warp> - help
+help.info=&6View information about a warp
+
+# /playerwarp count <add/del/info> <player> [amount] - help
+help.count=&6Add or Del amount of warps from a player
+
 # /playerwarp create <warp> - help
 help.create=&6Create a new warp
 
@@ -61,6 +67,42 @@ help.reload=&6Reload config and warps
 
 # /playerwarp updatemsg - help
 help.updatemsg=&6Update messages.properties file
+
+# Warp info top
+info.top=&6# &eWarp &c{0} &einfo &6#
+
+# Warp info owner
+info.owner=&6 - Owner\: {0}
+
+# Warp info world
+info.world=&6 - World\: {0}
+
+# Warp info position
+info.pos=&6 - XYZ\: {0}/{1}/{2}
+
+# Count - granted X warp
+count.added=&e{0} &awarps granted for &e{1}\!
+
+# Count - revoked X warp
+count.removed=&e{0} &awarps revoked from &e{1}\!
+
+# Count - revoke error
+count.notEnough=&e{0} &cdon''t have enough warps granted\!
+
+# Count - invalid arg (when not add/del/info)
+count.invalidMethod=&cThe specified method is not allowed\!
+
+# Count - get number of allowed warps
+count.info=&e{0} &bcan create &e{1} &bwarps.
+
+# Self explaining
+playerNotFound=&cThe specified player is not found\!
+
+# Self explaining
+playerNotOnline=&cThe specified player is not online\!
+
+# Self explaining
+amountNotNumber=&cThe specified amount is not a number\!
 
 # No permission
 noPerm=You don''t have permission to perform this command\!
@@ -90,5 +132,5 @@ worldDisallowed=You can''t use warps in this world!
 plugin=&e{0} plugin v{1} created by {2}
 
 # DO NOT TOUCH
-version=6.1
+version=8.2
 ```
