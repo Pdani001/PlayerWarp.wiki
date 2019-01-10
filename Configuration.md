@@ -26,6 +26,13 @@ worldAlias:
   world_the_end: The End
   world_nether: Nether
 
+# Delay before teleporting to a warp in seconds (To disable this, set it to 0 or lower)
+warpDelay: 0
+
+# Whether or not use case insensitivity
+# NOTE: If you set this to true, and there are more warps with the same name, but different cases, only one of them will be loaded.
+warpNameIgnoreCase: false
+
 # Disabled/Restricted warp names
 restricted:
   - create
