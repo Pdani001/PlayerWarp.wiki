@@ -125,6 +125,12 @@ warpLimitReached=&cYou can''t create more warps\! Your limit is &6{0} warps&c.
 # Message sent to the player, when warping
 warping=&6Warping to &c{0}&6...
 
+# Message sent to the player, before warping
+warpingDelayed=&6Warping to &c{0}&6 begins in &c{1} second(s)&6. Please don''t move...
+
+# Message sent to the player, if the warping was cancelled (player moved)
+warpingCancelled=&cWarping cancelled.
+
 # If the world is disallowed
 worldDisallowed=You can''t use warps in this world!
 
@@ -132,5 +138,5 @@ worldDisallowed=You can''t use warps in this world!
 plugin=&e{0} plugin v{1} created by {2}
 
 # DO NOT TOUCH
-version=8.2
+version=8.3
 ```
