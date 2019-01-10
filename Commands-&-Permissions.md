@@ -28,6 +28,9 @@ Defaults: true - grant by default, false - won't do anything, op - grant for ops
   * default: `false`
 * `playerwarp.create`
   * default: `false`
+* `playerwarp.create.override`
+  * default: `false`
+  * Permission to override existing warps
 * `playerwarp.remove`
   * default: `false`
 * `playerwarp.remove.others`
